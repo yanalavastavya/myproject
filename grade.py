@@ -1,0 +1,18 @@
+print("STUDENT GRADE CALCULATOR")
+
+name = input("Enter student name: ")
+marks = int(input("Enter marks: "))
+
+if marks >= 90:
+    grade = "A"
+elif marks >= 75:
+    grade = "B"
+elif marks >= 50:
+    grade = "C"
+else:
+    grade = "Fail"
+
+print("\nSTUDENT DETAILS")
+print("Name:", name)
+print("Marks:", marks)
+print("Grade:", grade)
